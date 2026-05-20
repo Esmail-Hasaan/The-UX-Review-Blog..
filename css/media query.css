@@ -1,0 +1,268 @@
+/* start media query ******************************** */
+/* ========= Bootstrap Media Queries ========= */
+
+/* Extra Small devices (phones) */
+@media (max-width: 575px) {
+}
+
+/* Small devices */
+@media (min-width: 576px) {
+  .user-interaction span {
+    width: 50%;
+  }
+}
+
+/* Medium devices */
+@media (min-width: 768px) {
+  h1 {
+    font-size: 72px;
+    line-height: 90px;
+  }
+  h5,
+  .menu,
+  .bars,
+  .close,
+  .hero p,
+  .posts-title,
+  footer i {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+  }
+  .hero p {
+    font-weight: 500;
+  }
+  .butt,
+  button,
+  .header p {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+  }
+  .butt {
+    font-weight: 700;
+  }
+  h4,
+  .logo,
+  .trending-now,
+  .categories,
+  .card-title {
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 36px;
+  }
+  .logo {
+    font-weight: 800;
+  }
+  h6,
+  p,
+  footer li {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+  }
+  .meet-the-auther-section p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    text-align: center;
+  }
+  .square1 {
+    width: 128px;
+    height: 128px;
+  }
+  .latest-section .card {
+    padding: 28px;
+    flex-direction: row;
+    gap: 32px;
+  }
+  .latest-section .header span {
+    display: inline-block;
+  }
+  .latest-section .img-box {
+    width: 160px;
+    height: 120px;
+  }
+  .discription-box {
+    width: auto;
+  }
+  .stiker {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+  }
+  h2 {
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 48px;
+  }
+  .meet-the-auther-section .img-box {
+    width: 120px;
+  }
+  .card i,
+  .categories span,
+  .auther-description,
+  .hero .img-container span,
+  footer .link a {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+  }
+  .meet-the-auther-section .shape1 {
+    width: 160px;
+    height: 160px;
+  }
+  footer .img-box {
+    width: 60px;
+    height: 60px;
+  }
+  footer p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px;
+  }
+
+  footer .content-box .item1 {
+    width: 100%;
+  }
+  footer .content-box .item2 {
+    width: 25%;
+  }
+  footer .content-box .item3 {
+    width: 75%;
+  }
+}
+/* Large devices */
+@media (min-width: 992px) {
+  .hero .item {
+    width: 50%;
+  }
+  .hero .img-container {
+    padding-left: 50px;
+  }
+  .hero .img-box {
+    transform: rotate(2deg);
+  }
+  .hero .img-container:hover .img-box {
+    transform: translate(-2px, -2px) rotate(2deg);
+  }
+  .meet-the-auther-section .item {
+    width: 50%;
+  }
+  .join-section .item {
+    width: 50%;
+  }
+  .join-section .member-info p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+  }
+  h3,
+  .trending-now-item span {
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 40px;
+  }
+}
+@media (max-width: 1199px) {
+  .menu {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    position: fixed;
+    top: 0;
+    right: -250px;
+    height: 100%;
+    width: 250px;
+    background-color: white;
+    padding: 20px;
+    flex-direction: column;
+    transition: all 0.5s;
+    z-index: 1001;
+  }
+  .menu ul {
+    flex-direction: column;
+    align-items: start;
+    width: 100%;
+  }
+  .menu ul li {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+  }
+  .menu ul li:hover {
+    transform: translatey(-4px);
+  }
+  .nav div.close {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .menu ul li i {
+    display: none;
+  }
+  .nav .container a.subscribe {
+    border: 4px solid black;
+    border-radius: 0;
+    transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 0.15s;
+    box-shadow: rgb(0, 0, 0) 3px 3px;
+  }
+  .nav a.subscribe:hover {
+    transform: translatey(-3px);
+  }
+  .rocket {
+    display: inline-block;
+  }
+  #bars {
+    display: block;
+  }
+  .bars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    padding: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    z-index: 1000;
+  }
+}
+
+/* Extra Large devices */
+@media (min-width: 1200px) {
+  .user-interaction span {
+    width: 25%;
+  }
+  .latest-section .content-box {
+    flex-direction: row;
+  }
+  .latest-section .item:first-child {
+    flex: 2;
+  }
+  .latest-section .item:last-child {
+    position: sticky;
+    top: 100px;
+    bottom: 10px;
+  }
+  .meet-the-auther-section .item {
+    width: 33.333%;
+  }
+  footer .content-box .item {
+    width: 33.333%;
+  }
+  footer .content-box .item1 {
+    flex: 2;
+  }
+  footer .content-box .item2 {
+    flex: 1;
+  }
+  footer .content-box .item3 {
+    flex: 2;
+  }
+}
+
+/* Extra Extra Large devices */
+@media (min-width: 1400px) {
+}
